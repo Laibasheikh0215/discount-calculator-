@@ -10,7 +10,21 @@
     
     <div class="shop-card">
         <div class="shop-header">
-            <img 
+            <img src="Assets/istockphoto-1938070533-612x612.jpg" alt="shoppingcart" id="shoppingcart">
+            <h2>Shopping Discount Calculator</h2>
+            <p class="text">Enter your bill and get instant discount.</p>
+        </div>
+
+        <div class="mb-3">
+            <label for="billAmount" class="form-label">Enter your Amount here (Rs):</label>
+            <input type="number" id="billAmount" class="form-label" placeholder="e.g. 10000">  
+        </div>
+
+        <div id="result" class="text-center mt-4">
+            <h5> Results:</h5>
+            <p id="dicountInfo"></p>
+            <p id="discountAmount"></p>
+            <p id="finalPrice"></p>
         </div>
     </div>
 </body>
